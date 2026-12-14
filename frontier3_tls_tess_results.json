@@ -1,0 +1,115 @@
+{
+  "stars": [
+    {
+      "name": "WASP-18 b",
+      "tic": "100100827",
+      "desc": "Hot Jupiter (10 M_Jup)",
+      "sectors": 1,
+      "n_cadences": 18297,
+      "span_days": 27.4,
+      "published_period_d": 0.94145,
+      "gpu_period_d": 0.94144,
+      "rel_err_pct": 0.0006,
+      "sde": 10.5,
+      "depth_ppm": 10546.0,
+      "dur_hr": 2.12,
+      "gpu_sec": 0.017
+    },
+    {
+      "name": "LHS 3844 b",
+      "tic": "410153553",
+      "desc": "Rocky Lava World (1.30 R_earth)",
+      "sectors": 1,
+      "n_cadences": 18270,
+      "span_days": 27.9,
+      "published_period_d": 0.46293,
+      "gpu_period_d": 0.46296,
+      "rel_err_pct": 0.0068,
+      "sde": 15.4,
+      "depth_ppm": 4484.0,
+      "dur_hr": 0.52,
+      "gpu_sec": 0.0167
+    },
+    {
+      "name": "Pi Mensae c",
+      "tic": "261136679",
+      "desc": "TESS's 1st Planet! Super-Earth (2.04 R_earth, ~300 ppm)",
+      "sectors": 2,
+      "n_cadences": 32742,
+      "span_days": 111.1,
+      "published_period_d": 6.2679,
+      "gpu_period_d": 11.18637,
+      "rel_err_pct": 10.7646,
+      "sde": 6.9,
+      "depth_ppm": 747.0,
+      "dur_hr": 2.1,
+      "gpu_sec": 0.049
+    },
+    {
+      "name": "TOI-700 c/b",
+      "tic": "150428135",
+      "desc": "Habitable-Zone M-Dwarf System (TOI-700 c=16.05d, b=9.98d)",
+      "sectors": 3,
+      "n_cadences": 45075,
+      "span_days": 111.0,
+      "published_period_d": 16.0511,
+      "gpu_period_d": 8.02601,
+      "rel_err_pct": 0.0058,
+      "sde": 8.2,
+      "depth_ppm": 1003.0,
+      "dur_hr": 1.5,
+      "gpu_sec": 0.0983
+    },
+    {
+      "name": "L 98-59 b/c/d",
+      "tic": "307210830",
+      "desc": "Multi-Planet Sub-Earth/Earth System (0.85, 1.38, 1.52 R_earth)",
+      "sectors": 2,
+      "n_cadences": 34597,
+      "span_days": 109.5,
+      "published_period_d": 3.69068,
+      "gpu_period_d": 3.69087,
+      "rel_err_pct": 0.0053,
+      "sde": 20.5,
+      "depth_ppm": 1502.0,
+      "dur_hr": 1.38,
+      "gpu_sec": 0.0497
+    }
+  ],
+  "cpu_benchmark": {
+    "star": "Pi Mensae c",
+    "N_pts": 32742,
+    "n_periods": 20000,
+    "gpu_sec": 0.049,
+    "cpu_est_sec": 45.55,
+    "speedup_vs_cpu": 930.0,
+    "models_per_sec_B": 1.46,
+    "median_rel_err": 0.00109
+  },
+  "l98_59_iterative_multiplanet": [
+    {
+      "iteration": 1,
+      "period_d": 3.69087,
+      "sde": 20.5,
+      "depth_ppm": 1502.0,
+      "dur_hr": 1.38,
+      "gpu_sec": 0.0497
+    },
+    {
+      "iteration": 2,
+      "period_d": 2.25311,
+      "sde": 13.1,
+      "depth_ppm": 587.0,
+      "dur_hr": 1.06,
+      "gpu_sec": 0.0485
+    },
+    {
+      "iteration": 3,
+      "period_d": 7.44842,
+      "sde": 15.2,
+      "depth_ppm": 890.0,
+      "dur_hr": 1.4,
+      "gpu_sec": 0.0465
+    }
+  ]
+}
